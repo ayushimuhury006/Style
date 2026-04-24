@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ayushi Outfit Visualiser</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Ayushi ✨ Outfit Visualiser</h1>
+
+  <div class="container">
+
+    <!-- Controls -->
+    <div class="controls">
+      <h2>Customize Outfit</h2>
+
+      <label>Sleeves</label>
+      <select id="sleeve">
+        <option>Short</option>
+        <option>Long</option>
+        <option>Sleeveless</option>
+      </select>
+
+      <label>Neckline</label>
+      <select id="neckline">
+        <option>Round</option>
+        <option>V-Neck</option>
+        <option>Square</option>
+      </select>
+
+      <label>Length</label>
+      <input type="range" id="length" min="50" max="200" value="100">
+
+      <label>Color</label>
+      <input type="color" id="color" value="#ff69b4">
+
+      <button onclick="updateOutfit()">Apply Outfit</button>
+    </div>
+
+    <!-- Avatar -->
+    <div class="avatar">
+      <div class="head"></div>
+      <div id="outfit" class="body">
+        <p id="sleeveText"></p>
+        <p id="neckText"></p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
